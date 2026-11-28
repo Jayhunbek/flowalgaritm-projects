@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Jayhunbek20122"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-26 05:32:14 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtSzk2RTRORTsyMDI2LTExLTI2OzA1OjE4OjE5IFBNOzI5MTI="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtSzk2RTRORTsyMDI2LTExLTI2OzA1OjMyOjE0IFBNOzE7MzAxMQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="xarid" type="Integer" array="False" size=""/>
+            <declare name="masofa" type="Real" array="False" size=""/>
+            <output expression="&quot;xarid  summasini kiriting&quot;" newline="True"/>
+            <input variable="xarid"/>
+            <output expression="&quot;manzilgacha masofani kiriting&quot;" newline="True"/>
+            <input variable="masofa"/>
+            <if expression="xarid &gt;=200 and masofa &gt;=10">
+                <then>
+                    <output expression="&quot;tabriklaymiz sizga tekin&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;tekin yetkazib bera olmaymiz&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

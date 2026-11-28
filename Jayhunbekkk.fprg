@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Jayhunbekkk"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-26 04:53:53 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtSzk2RTRORTsyMDI2LTExLTI2OzA0OjQ0OjU5IFBNOzI5MTQ="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtSzk2RTRORTsyMDI2LTExLTI2OzA0OjUzOjUzIFBNOzE7MzAxNg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ball" type="Integer" array="False" size=""/>
+            <declare name="Davomat" type="Integer" array="False" size=""/>
+            <output expression="&quot;Imtihon balini kiriting&quot;" newline="True"/>
+            <input variable="ball"/>
+            <output expression="&quot;Davomat balini kiriting&quot;" newline="True"/>
+            <input variable="Davomat"/>
+            <if expression="ball &gt;=85 and Davomat &gt;=80">
+                <then>
+                    <output expression="&quot;molades arkak&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;bu guningdan o'lganing yoxshi behoyir&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
