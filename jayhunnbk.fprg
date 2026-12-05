@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="jayhunnbk"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-05 05:20:29 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtSzk2RTRORTsyMDI2LTEyLTA1OzA1OjEwOjA5IFBNOzI5MDE="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtSzk2RTRORTsyMDI2LTEyLTA1OzA1OjIwOjI5IFBNOzE7MzAxMg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="miqdor" type="Integer" array="False" size=""/>
+            <do expression="miqdor &lt; 1 or miqdor &gt; 50">
+                <output expression="&quot;miqdorni kiriting(1-50)&quot;" newline="True"/>
+                <input variable="miqdor"/>
+            </do>
+            <output expression="&quot;qabul boldi&quot; &amp; miqdor" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
